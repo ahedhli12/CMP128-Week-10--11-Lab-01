@@ -12,15 +12,15 @@ Define Java classes, use constructors and accessors, and demonstrate them from a
 
 ### Java Starter Files
 
-Keep the Java source files in the repository root. Complete the programs yourself. Follow any filename or class-name requirements in the Blackboard assignment.
+Keep the supplied Java source files in the repository root. The filenames below match the starter files; follow any class and file names explicitly required by the Blackboard assignment.
 
-#### Part 1: `Date.java` and `DateDemo.java`
+#### Problem 1: `Date.java` and `DateDemo.java`
 
-Implement the `Date` class with month, day, and year. Follow the handout’s validation rules and display the date in all three requested formats. Demonstrate the class in a separate runnable program.
+Define a class named `Date` with integer month, day, and year fields. Reject days outside **1–31** and months outside **1–12**. Provide methods that display the date in each format shown in the handout: numeric month/day/year, month name followed by day and year, and day followed by month name and year. Demonstrate the class in a runnable program.
 
-#### Part 2: `Employee.java` and `EmployeeDemo.java`
+#### Problem 2: `Employee.java` and `EmployeeDemo.java`
 
-Implement the `Employee` class with name, ID, department, and position. Add the specified constructors and accessor/mutator methods. Demonstrate the class with the three sample records provided in Blackboard.
+Define an `Employee` class with `String name`, `int idNumber`, `String department`, and `String position`. Provide three constructors: one that initializes all four fields; one that initializes name and ID and sets department and position to empty strings; and a no-argument constructor that sets all strings to empty and ID to **0**. Add getters and setters for the fields. In a separate runnable program, construct three employees from the sample records in the Blackboard handout and display each employee’s information.
 
 ### Review Your Work
 
@@ -28,10 +28,39 @@ Check a valid date in all three formats, out-of-range day and month inputs, and 
 
 Complete [AI-Use-Report.md](AI-Use-Report.md) and follow the [AI Use Policy](AI-Use-Policy.md). Use Copilot for hints and debugging guidance, not to write the solution.
 
-### Submit Your Lab
+### Getting Started
 
-1. Use this template to create your own public repository named `LastName-FirstName-CMP128-Week10-11-Lab01`. Clone **your** repository, not the instructor’s starter. Open the folder in VS Code or the assigned Java IDE.
-2. Run and test your programs. In the terminal, use `git remote -v` to verify that `origin` points to your repository. Commit and push your completed Java files as directed in Blackboard.
-3. In Blackboard Ultra, submit `LastName_FirstName_CMP128_Week10-11_Lab01.docx` with your name, course and section, week and lab number, run instructions, any problems, complete Java code, input screenshots if applicable, output screenshots, your completed Copilot Use Report, and the link to your public repository. Keep the Word document, screenshots, and personal information out of the public repository.
+1. Open this starter repository and select **Use this template → Create a new repository**.
+2. Choose your personal GitHub account, name the repository `LastName-FirstName-CMP128-Week10-11-Lab01`, and set it to **Public**.
+3. Clone your **own** repository, not the instructor’s starter repository. Open the folder in Visual Studio Code or the Java IDE specified in class.
+4. Complete the assignment and test all Java programs.
 
-**Blackboard Ultra is the official submission location. A GitHub push alone does not submit your lab.**
+### GitHub Submission
+
+Verify that `origin` points to your own repository. Commit and push your completed `.java` files. Run these commands one at a time from your repository:
+
+```bash
+git status
+git add .
+git commit -m "Complete Weeks 10–11, Lab 1"
+git push origin main
+```
+
+Open your repository on GitHub and confirm that your latest Java files appear. Keep the Word document, screenshots, and personal information in Blackboard, not in the public repository.
+
+### Blackboard Ultra Submission
+
+Submit one Word document named `LastName_FirstName_CMP128_Week10-11_Lab01.docx` containing:
+
+- Student’s name
+- Course and section number
+- Week and lab number (Blackboard Lab Assignment 7)
+- Special instructions or comments about running the programs
+- Problems encountered, including what runs and where a program still has problems
+- Complete Java source code
+- Input screenshots, if applicable
+- Output screenshots
+- Completed GitHub Copilot Use Report
+- Link to your public GitHub repository
+
+Submit the Word document through Blackboard Ultra by the deadline. **A GitHub upload alone does not count as submitting the lab.**
