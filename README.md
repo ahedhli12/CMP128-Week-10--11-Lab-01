@@ -8,7 +8,10 @@ Open **Lab Assignment 7** in the **Week 10–11 Activities** group in Blackboard
 
 ## Starter Files
 
-- `Main.java`: optional Java entry-point scaffold. Rename or replace it as required by the handout, and use a separate file for each public class.
+- `Date.java`
+- `DateDemo.java`
+- `Employee.java`
+- `EmployeeDemo.java`
 - [AI Use Policy](AI-Use-Policy.md)
 - [GitHub Copilot Use Report](AI-Use-Report.md)
 
